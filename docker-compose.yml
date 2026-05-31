@@ -1,0 +1,25 @@
+version: "3.9"
+services:
+  node1:
+    build: .
+    environment:
+      ADDR: ":7001"
+      CAPACITY: "50000"
+    ports:
+      - "7001:7001"
+
+  node2:
+    build: .
+    environment:
+      ADDR: ":7002"
+      CAPACITY: "50000"
+    ports:
+      - "7002:7002"
+
+  node3:
+    build: .
+    environment:
+      ADDR: ":7003"
+      CAPACITY: "50000"
+    ports:
+      - "7003:7003"
